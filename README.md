@@ -1,2 +1,2 @@
-# Simple-Music-Desktop-App
-A desktop music app in c++ that utilizes the raygui / raylib libraries.
+# Desktop-Music-Player
+UI for a desktop music app in c++ that utilizes the raygui / raylib libraries.
