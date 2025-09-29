@@ -1,7 +1,11 @@
 # Desktop-Music-Player
-An UI shell written in C / C++ for a desktop music player application including features such as drop-downs with plausible menu options, mechanisms for playing, pausing, and skip to next / previous songs, and responsive display. The drop-down menus currently just open up to generic message boxes. This UI was built using the [raylib](https://www.raylib.com/) / [raygui](https://github.com/raysan5/raygui) libraries!
+A GUI written in C / C++ for a desktop music player application including features such as drop-downs with plausible menu options, mechanisms for playing, pausing, and skip to next / previous songs, and responsive display. The drop-down menus currently just open up to generic message boxes. This was built using the [raylib](https://www.raylib.com/) / [raygui](https://github.com/raysan5/raygui) libraries!
 
-You can just download the `.exe` file in this repository and open it on your computer to preview and interact with this UI.
+
+NOTE: this is not an actual functional desktop app, just the GUI for one.
+
+
+You can just download the `.exe` file in this repository and open it on your computer to preview and interact with this GUI.
 
 ## To run this on your local machine
 1. Install gcc / other related tools on your machine if it's not already installed; for my Windows machine, I followed this tutorial: https://code.visualstudio.com/docs/cpp/config-mingw
